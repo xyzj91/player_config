@@ -1,15 +1,19 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "downloadUrl": "https://github.com/xyzj91/LeboPlayer/releases/download/v0.2.0/lebo-0.2.0.apk",
-  "publishedAt": "2026-09-18",
+  "versionCode": 8,
+  "versionName": "1.1.5",
+  "downloadUrl": "https://github.com/xyzj91/LeboPlayer/releases/download/v1.1.5/lebo-1.1.5.apk",
+  "sizeBytes": 15321770,
+  "md5": "8bf9f6461b22f3480802496e41b61f79",
+  "publishedAt": "2026-12-14",
   "forceUpdate": false,
   "releaseNotes": [
-    "新增「设置」页：版本检测与清除缓存",
-    "版本检测支持启动自动检查与手动检查，支持应用内直接下载安装新版本",
-    "清除缓存现在能一并清掉视频播放缓存与封面图缓存，已下载的剧集不受影响",
-    "电视直播：页头星标改为收藏频道列表，收藏按频道单独记忆",
-    "详情页交互与空状态插画对齐参考设计",
-    "修复横屏播放页部分面板与顶栏图标的遮挡问题"
+    "适配追剧达人 2.1.6 协议 —— 配置支持多节点候选与 bootstrap 动态节点表，主入口不可用自动切换",
+    "新增：首页轮播改用 index_recommend.banners",
+    "新增：讨论区官方置顶评论（显示在首位）",
+    "新增：详情页热度上报 vod_heat_add，每部剧上报一次",
+    "新增：app_config / advert 信封接口，启动时预热",
+    "修复：配置 6 小时 TTL 过期后重新拉取，远程失败时沿用旧配置不白屏",
+    "修复：首页/分类/搜索接口走 chunked+gzip 时解析失败",
+    "调整：不展示接口下发的 top_notice 公告条"
   ]
 }
