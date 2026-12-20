@@ -1,19 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.5",
-  "downloadUrl": "https://githubproxy.cc/https://github.com/xyzj91/LeboPlayer-releases/releases/download/v1.1.5/lebo-1.1.5.apk",
-  "sizeBytes": 15321770,
-  "md5": "8bf9f6461b22f3480802496e41b61f79",
-  "publishedAt": "2026-12-14",
+  "versionCode": 9,
+  "versionName": "1.1.6",
+  "downloadUrl": "https://githubproxy.cc/https://github.com/xyzj91/LeboPlayer-releases/releases/download/v1.1.6/lebo-1.1.6.apk",
+  "sizeBytes": 15756849,
+  "md5": "690980236b6ca224a50d11788aeba91c",
+  "publishedAt": "2026-12-20",
   "forceUpdate": false,
   "releaseNotes": [
-    "适配追剧达人 2.1.6 协议 —— 配置支持多节点候选与 bootstrap 动态节点表，主入口不可用自动切换",
-    "新增：首页轮播改用 index_recommend.banners",
-    "新增：讨论区官方置顶评论（显示在首位）",
-    "新增：详情页热度上报 vod_heat_add，每部剧上报一次",
-    "新增：app_config / advert 信封接口，启动时预热",
-    "修复：配置 6 小时 TTL 过期后重新拉取，远程失败时沿用旧配置不白屏",
-    "修复：首页/分类/搜索接口走 chunked+gzip 时解析失败",
-    "调整：不展示接口下发的 top_notice 公告条"
+    "优化冷启动配置加载，优先使用已验证的本地配置，并合并重复的刷新请求。",
+    "优化 QQDay 镜像下载，支持双线路并发和缓存镜像超时后重新发现。"
   ]
 }
