@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.6",
-  "downloadUrl": "https://githubproxy.cc/https://github.com/xyzj91/LeboPlayer-releases/releases/download/v1.1.6/lebo-1.1.6.apk",
-  "sizeBytes": 15756849,
-  "md5": "690980236b6ca224a50d11788aeba91c",
+  "versionCode": 10,
+  "versionName": "1.1.7",
+  "downloadUrl": "https://githubproxy.cc/https://github.com/xyzj91/LeboPlayer-releases/releases/download/v1.1.7/lebo-1.1.7.apk",
+  "sizeBytes": 15773233,
+  "md5": "78443db43ac8dfe24dec120ed3459498",
   "publishedAt": "2026-12-20",
   "forceUpdate": false,
   "releaseNotes": [
-    "优化冷启动配置加载，优先使用已验证的本地配置，并合并重复的刷新请求。",
-    "优化 QQDay 镜像下载，支持双线路并发和缓存镜像超时后重新发现。"
+    "检查更新优先复用已验证的加速线路，线路异常时自动切换。",
+    "安装包下载失败时自动尝试备用线路，下载完成后核对版本和签名。"
   ]
 }
